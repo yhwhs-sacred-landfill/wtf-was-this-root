@@ -15,3 +15,7 @@ help:
 
 $(IX_TARGETS): $(IX_PORT)
 	+$(MAKE) -C "$(IX)" HOME_TREE="$(CURDIR)" $@
+
+
+.PHONY: db
+db: ; @cat -- README.md
